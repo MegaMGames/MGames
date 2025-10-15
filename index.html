@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MGAMES</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bartle&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bartle&family=BBH+Sans+Bogle&display=swap');
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #5e0000;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #ff1e1e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-family: 'BBH Sans Bartle', sans-serif;
+        }
+        .game-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, 150px);
+            grid-auto-rows: 150px;
+            gap: 20px;
+            padding: 20px;
+            justify-content: start;
+        }
+        .game-card {
+            background-color: rgb(255, 172, 172);
+            border-radius: 15px; /* round outer corners */
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            overflow: hidden; /* ensures rounded edges apply to everything inside */
+            transition: transform 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            aspect-ratio: 1 / 1;
+        }
+        .game-card:hover {
+            transform: scale(1.05);
+        }
+        .game-card img {
+            max-width: 80%;
+            max-height: 80%;
+            object-fit: contain;
+            border-radius: 10px; /* round the icon itself */
+        }
+        .game-card a {
+            text-decoration: none;
+            color: rgb(95, 0, 0);
+            display: block;
+            padding: 10px;
+            font-family: 'BBH Sans Bogle', sans-serif;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1 style="color: #ffb71b;">MGAMES</h1>
+</header>
+
+<div class="game-grid">
+    <div class="game-card">
+        <a href="2048.html">
+            <img src="https://m.media-amazon.com/images/I/4170y5pRMTL.png" alt="2048">
+            <span>2048</span>
+        </a>
+    </div>
+    <div class="game-card">
+        <a href="SuperMario.html">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMk5lXjt8WO3iCoNXzDDYEOv4c_v1DnR0isw&s" alt="Super Mario">
+            <span>Super Mario</span>
+        </a>
+    </div>
+        <div class="game-card">
+        <a href="fruitninja.html">
+            <img src="https://img.poki-cdn.com/cdn-cgi/image/q=78,scq=50,width=314,height=314,fit=cover,f=auto/c4dc286c30b8fbde45a0b5d4fe6f2146/fruit-ninja.png" alt="Cat Simulator">
+            <span>Fruit Ninja</span>
+        </a>
+    </div>
+        <div class="game-card">
+        <a href="snowrider.html">
+            <img src="https://snowrider3d.com/data/image/game/snow-rider-3d.png1.PNG" alt="Snow Rider 3d">
+            <span>Snow Rider 3d</span>
+        </a>
+    </div>
+</div>
+
+</body>
+</html>
